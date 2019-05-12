@@ -18,8 +18,8 @@
 | -o |DIR | Output directory |
 | -t |INT | Number of threads available for use. (<=53) [Default=1] |
 | -f, --filter | file.BED | BED file with genomic regions to be excluded (e.g. telomeres and centromeres). Either specify name of supported reference genome filter (i.e. hg38, hg19, mm10, mm9) or provide FULL path to own BED file. |[Default=None] |
-| -w, --SVlen | INT |(Minimum length estimation of SV to be detected, >=100 bases recommended. [Default=100] |
-| -n, --mincov | INT |(Minimum coverage of short reads spanning over SV breakpoint region on long read [Default=0] |
-| -m, --maxcov | INT |(Maximum coverage of short reads spanning over SV breakpoint region on long read [Default=100] |
+| -w, --SVlen | INT | Minimum length estimation of SV to be detected, >=100 bases recommended. [Default=100] |
+| -n, --mincov | INT | Minimum coverage of short reads spanning over SV breakpoint region on long read [Default=0] |
+| -m, --maxcov | INT | Maximum coverage of short reads spanning over SV breakpoint region on long read [Default=100] |
 | -p | FLOAT | Minimum percentage of unmapped bases within a long read to be considered as a split-read (0.05 to 0.50) [Default=0.05] |
 | -S | FLOAT | SV threshold score, increasing this will increase precision but decrease recall (>=0) [Default=2.6] |
