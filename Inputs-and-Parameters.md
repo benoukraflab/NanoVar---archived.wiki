@@ -15,7 +15,7 @@
 | -l | longread.fa | Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA |
 | -s1 | shortread1.fa | NGS paired-end short read first mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional) |
 | -s2 | shortread2.fa | NGS paired-end short read second mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional) |
-| -o |DIR | Output directory |
+| -o |DIR | Output directory [Default=./]|
 | -t |INT | Number of threads available for use. (<=53) [Default=1] |
 | -f, --filter | file.BED | BED file with genomic regions to be excluded (e.g. telomeres and centromeres). Either specify name of supported reference genome filter (i.e. hg38, hg19, mm10, mm9) or provide FULL path to own BED file. |[Default=None] |
 | -w, --SVlen | INT | Minimum length estimation of SV to be detected, >=100 bases recommended. [Default=100] |
