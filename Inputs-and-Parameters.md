@@ -2,13 +2,15 @@
 ### Mandatory
 * Long-read FASTQ/FASTA file
 * Reference genome in FASTA format (e.g. GRCH38 Human reference genome hg38)
-### Optional
+### Recommended
 * Coordinate exclusion BED file (See option -f below)
   
 ## NanoVar options
-* -h, --help (Show this help menu)
-* -v, --version (Print NanoVar version)
-* -q, --quiet (Disable progress bar verbose)
+| Parameter | Argument | Comment |
+| :--- | :--- | :--- |
+| `-h`, --help | | Show this help menu |
+| `-v`, --version | | Print NanoVar version |
+|`-q`, --quiet | | Disable progress bar verbose |
 * -r FILE (Reference genome in FASTA)
 * -l FILE (Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA)
 * -s1 FILE (NGS paired-end short read first mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional))
