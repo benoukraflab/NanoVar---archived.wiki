@@ -9,7 +9,7 @@
 | Parameter | Argument | Comment |
 | :--- | :--- | :--- |
 | -h, --help | NIL | Show this help menu |
-| -v, --version | NIL | Print NanoVar version |
+| -v,    --version | NIL | Print NanoVar version |
 | -q, --quiet | NIL | Disable progress bar verbose |
 | -r | reference.fa | Reference genome in FASTA |
 | -l | longread.fa | Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA |
