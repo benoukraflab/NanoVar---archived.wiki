@@ -8,9 +8,9 @@
 ## NanoVar options
 | Parameter | Argument | Comment |
 | :--- | :--- | :--- |
-| `-h`, --help | | Show this help menu |
-| `-v`, --version | | Print NanoVar version |
-|`-q`, --quiet | | Disable progress bar verbose |
+| `-h, --help` | NIL | Show this help menu |
+| `-v, --version` | NIL | Print NanoVar version |
+|`-q, --quiet` | NIL | Disable progress bar verbose |
 * -r FILE (Reference genome in FASTA)
 * -l FILE (Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA)
 * -s1 FILE (NGS paired-end short read first mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional))
