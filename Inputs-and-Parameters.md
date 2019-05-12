@@ -11,15 +11,15 @@
 | `-h, --help` | NIL | Show this help menu |
 | `-v, --version` | NIL | Print NanoVar version |
 |`-q, --quiet` | NIL | Disable progress bar verbose |
-* -r FILE (Reference genome in FASTA)
-* -l FILE (Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA)
-* -s1 FILE (NGS paired-end short read first mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional))
-* -s2 FILE (NGS paired-end short read second mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional))
-* -o DIR (Output directory)
-* -t INT (Number of threads available for use. [1])
-* -f, --filter FILE (BED file with genomic regions to be excluded (e.g. telomeres and centromeres). Either specify name of supported reference genome filter (i.e. hg38, hg19, mm10, mm9) or provide FULL path to own BED file. [None])
-* -w, --SVlen INT (Minimum length estimation of SV to be detected, >=100 bases recommended. [100])
-* -n, --mincov INT (Minimum coverage of short reads spanning over SV breakpoint region on long read [0])
-* -m, --maxcov INT (Maximum coverage of short reads spanning over SV breakpoint region on long read [100])
-* -p FLOAT (Minimum percentage of unmapped bases within a long read to be considered as a split-read (0.05 to 0.50) [0.05])
-* -S FLOAT (SV threshold score, increasing this will increase precision but decrease recall (=<0) [2.6])
+| `-r` | reference.fa | Reference genome in FASTA |
+| `-l` | longread.fa | Long reads (ONT/PacBio/etc) in FASTQ/FASTA or gzip/zip-compressed FASTQ/FASTA |
+| `-s1` | shortread1.fa | NGS paired-end short read first mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional) |
+| `-s2` | shortread2.fa | NGS paired-end short read second mates in FASTQ/FASTA or gzip-compressed FASTQ/FASTA (Optional) |
+| `-o` |DIR | Output directory |
+| `-t` |INT | Number of threads available for use. (>=53) [Default=1] |
+| `-f, --filter` | file.BED | BED file with genomic regions to be excluded (e.g. telomeres and centromeres). Either specify name of supported reference genome filter (i.e. hg38, hg19, mm10, mm9) or provide FULL path to own BED file. |[Default=None] |
+| `-w, --SVlen` | INT |(Minimum length estimation of SV to be detected, >=100 bases recommended. [Default=100] |
+| `-n, --mincov` | INT |(Minimum coverage of short reads spanning over SV breakpoint region on long read [Default=0] |
+| `-m, --maxcov` | INT |(Maximum coverage of short reads spanning over SV breakpoint region on long read [Default=100] |
+| `-p` | FLOAT | Minimum percentage of unmapped bases within a long read to be considered as a split-read (0.05 to 0.50) [Default=0.05] |
+| `-S` | FLOAT | SV threshold score, increasing this will increase precision but decrease recall (<=0) [Default=2.6] |
