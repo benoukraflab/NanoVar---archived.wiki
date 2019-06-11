@@ -3,7 +3,8 @@ The NanoVar report is an output file that reports the run details, results summa
 
 ### i. Run details
 ![images/nanovar_run_details.png](images/nanovar_run_details.png | width=100)
-<img src="images/nanovar_run_details.png" width="100">
+
+<img src="images/nanovar_run_details.png" width="600">
 
 This table reports basic information such as the full paths to the input files (sample long-read FASTA and reference genome), the full path to the output filtered VCF file, and the SV score threshold used for the true SV enrichment.
 
