@@ -25,7 +25,7 @@ This table contains characterized SV information for the **top 1000 SVs** in the
 | 8 | Score | Raw probability score before Phred conversion to QUAL confidence scores. |
 | 9 | No. of breakend-sup reads | Average number of long-reads supporting the/both breakend(s). |
 | 10 | No. of breakend-opp reads | Average number of long-reads NOT supporting the/both breakend(s). |
-| 11 | Breakend read ratio | Same as SVRATIO in VCF (See [Ouput](https://github.com/benoukraflab/NanoVar/wiki/Output)). Estimates SV zygosity (1.0 ~ Homozygous, 0.5 ~ Heterozygous). |
+| 11 | Breakend read ratio | Same as SVRATIO in VCF (See [Output](https://github.com/benoukraflab/NanoVar/wiki/Output)). Estimates SV zygosity (1.0 ~ Homozygous, 0.5 ~ Heterozygous). |
 | 12 | No. of breakend-sup short reads | Average number of short-reads supporting the/both breakend(s). |
 | 13 | SV ID | Shortened SV identification code formatted as such: (An assigned unique id)\~(first eight characters of the read name of a SV supporting read). |
 
