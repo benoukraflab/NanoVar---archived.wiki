@@ -36,7 +36,11 @@ Each line in the VCF file body represents an SV. For SVs that have two breakends
 _Note that columns are separated by semi-colons ";"._
 
 ### HTML report
+<<<<<<< HEAD
 Please visit the NanoVar report page [here](https://github.com/cytham/nanovar-dev/wiki/NanoVar-report).
+=======
+Please visit the NanoVar report page [here](https://github.com/benoukraflab/NanoVar/wiki/NanoVar-report).
+>>>>>>> 63d7e38063a34d4af88d664ef4be070c5096874b
 
 ### SV-read overlap file
 This file allows you to search for the names of all the long reads which support a particular SV. The ID of an SV (column 3 of VCF file) is defined by a unique id followed by the read name of a read which produced the SV (aka the "leader" read). The "leader" read can be used to find all other SV supporting reads through this TSV file. This file connects the "leader" read to its "supporting" reads for each SV. See example below. 
