@@ -30,44 +30,32 @@ This table contains characterized SV information for the **top 1000 SVs** in the
 | 13 | SV ID | Shortened SV identification code formatted as such: (An assigned unique id)\~(first eight characters of the read name of a SV supporting read). |
 
 #### Fig 2. Distribution of SV types
-![images/sv_type_donut.png](images/sv_type_donut.pngg)
-
 <img src="images/sv_type_donut.png" width="530" alt="donut">
 
 A donut chart showing the distribution of the different SV types characterized in the sample.
 
 #### Fig 3. Size distribution of SVs across SV types
-![images/sv_lengths.png](images/sv_lengths.pngg)
-
 <img src="images/sv_lengths.png" width="530" alt="sv_len">
 
 Bar-charts displaying the size distribution of each SV types for SVs characterized in the sample. The sizes of tandem duplications are not be determined by NanoVar.
 
 #### Fig 4. Scatter plot between SV confidence score and read ratio
-![images/scatter1.png](images/scatter1.pngg)
-
 <img src="images/scatter1.png" width="530" alt="scatter1">
 
 Scatter plot showing the confidence score and breakend read ratio of each SV characterized in the sample. Each point in the plot represents an SV. Generally, a positive correlation should be observed in the plot. SVs with a breakend read ratio of <0.3 would usually have a confidence score of <2.6 and be removed from the filtered VCF file together with all other SVs that fall below the threshold score (red line).
 
 #### Fig 5. Scatter plot between SV confidence score and read depth
-![images/scatter2.png](images/scatter2.pngg)
-
 <img src="images/scatter2.png" width="530" alt="scatter2">
 
 Scatter plot showing the confidence score and supporting read depth of each SV characterized in the sample. Each point in the plot represents an SV. The plot should show a positive correlation between the two variables. SVs with only a single breakend-supporting read should fall below the threshold value of 2.6 (red line) and be removed from the filtered VCF file together with all other SVs that fall below the threshold score.
 
 ### iii. Quality control (QC) statistics
 #### Fig 6. Distribution of read lengths of input FASTA
-![images/read_length_dist.png](images/read_length_dist.pngg)
-
 <img src="images/read_length_dist.png" width="530" alt="read_length">
 
 Histogram showing the distribution of read lengths of the long reads from the input sample FASTA file. Ideally, majority of the reads should have lengths more than 1000 bases for reliable SV characterization analysis by NanoVar.
 
 #### Fig 7. Depth of coverage across genome
-![images/depth_of_coverage.png](images/depth_of_coverage.pngg)
-
 <img src="images/depth_of_coverage.png" width="530" alt="depth">
 
 This plot shows the estimated depth of coverage across the reference genome by mapped long reads of the input sample. The curve is estimated from calculating the read depth across 10000 random points in the reference genome. Ideally, the plot should look similar to the one shown here or has a curve that is shifted more toward the right. For comprehensive SV discovery, the peak of the curve should be more than or close to 4X depth of coverage as shown in the plot here.
