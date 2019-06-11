@@ -2,8 +2,6 @@
 The NanoVar report is an output file that reports the run details, results summary, and quality control statistics of a NanoVar run. It is a convenient and quick way to visualize results and evaluate the credibility of a run. The report is in HTML format and can be viewed using a web browser (e.g. Chrome, Firefox). Please note that the report is not a standalone file and has to be placed within the directory of "nanovar_results" when it is accessed as it requires other supporting files in the same directory.
 
 ### i. Run details
-![images/nanovar_run_details.png](images/nanovar_run_details.png | width=100)
-
 <img src="images/nanovar_run_details.png" width="670">
 
 This table reports basic information such as the full paths to the input files (sample long-read FASTA and reference genome), the full path to the output filtered VCF file, and the SV score threshold used for the true SV enrichment.
@@ -32,7 +30,8 @@ This table contains characterized SV information for the **top 1000 SVs** in the
 | 13 | SV ID | Shortened SV identification code formatted as such: (An assigned unique id)\~(first eight characters of the read name of a SV supporting read). |
 
 #### Fig 2. Distribution of SV types
-![images/sv_type_donut.png](images/sv_type_donut.png)
+![images/sv_type_donut.png](images/sv_type_donut.pngg)
+<img src="images/sv_type_donut.png" width="570">
 
 A donut chart showing the distribution of the different SV types characterized in the sample.
 
