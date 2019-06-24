@@ -5,4 +5,9 @@ NanoVar is a structural variant (SV) caller that uses low-depth long-read sequen
 ### Publication
 Submission in progress
 
+### Contents
+1. [Home](https://github.com/benoukraflab/NanoVar/wiki)
+2. [Inputs and parameters](https://github.com/benoukraflab/NanoVar/wiki/Inputs-and-Parameters)
+3. [NanoVar report](https://github.com/benoukraflab/NanoVar/wiki/NanoVar-report)
+4. [Output](https://github.com/benoukraflab/NanoVar/wiki/Output)
 
